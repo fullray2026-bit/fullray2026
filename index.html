@@ -121,7 +121,35 @@
     @media (max-width: 768px) { .vision-title { white-space: normal; } }
     .vision-cards .mini-card { background-color: rgba(247, 244, 238, 0.95) !important; font-weight: 500 !important; }
     .vision-cards .mini-card span { color: #1A2F2F !important; }
+      /* Responsive navigation and contact form */
+    .menu-toggle { display: none; }
+    .hero-grid > *, .split > *, .contact-box > * { min-width: 0; }
+    h1 { width: auto !important; overflow-wrap: anywhere; }
+    section[id], main[id] { scroll-margin-top: 100px; }
+    .contact-form { min-width: 0; }
+    .contact-form button { min-height: 48px; font: inherit; font-weight: 700; }
+    .contact-form button:disabled { opacity: .65; cursor: wait; }
+    .form-status { margin: 0; font-size: 14px; }
+    .form-status[data-state="error"] { color: #a32c2c; }
+    .form-status[data-state="success"] { color: var(--green); }
+    @media (max-width: 900px) {
+      .nav-wrap { position: relative; gap: 10px; }
+      .logo-text { font-size: 13px; }
+      .logo-text small { font-size: 9px; }
+      .logo-mark { flex: 0 0 34px; width: 34px; height: 34px; }
+      .menu-toggle { display: block; flex-shrink: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--green); padding: 10px; font: inherit; font-size: 12px; cursor: pointer; }
+      .main-nav.is-open { display: flex; position: absolute; top: 82px; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--cream); padding: 12px; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 24px rgba(47,79,79,.12); }
+      .main-nav a { padding: 12px; }
+      .hero-grid { gap: 32px; }
+      .hero-visual { width: 100%; min-width: 0; min-height: 370px; }
+      .visual-card { inset: auto 18px 24px; padding: 24px; }
+      .hero-lead { font-size: 19px; }
+      .contact-box { padding: 24px; gap: 28px; }
+      .contact-form button { width: 100%; }
+    }
   </style>
+</head>
+<body>
 <header class="site-header">
     <div class="container nav-wrap">
       <a href="#top" class="logo">
@@ -131,7 +159,8 @@
           <small>フクズイ株式会社 / Full Ray Co., Ltd.</small>
         </span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="メニューを開閉">メニュー ☰</button>
+      <nav id="main-navigation" class="main-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#vision">Vision</a>
@@ -194,10 +223,10 @@
           <h2>A Fukuoka-based gateway connecting Japanese suppliers with Global Markets.</h2>
         </div>
         <div class="body-copy">
-          <p>福瑞株式会社（フクズイカブシキガイシャ）は、福岡を拠点とする日本法人です。日本のメーカー、地域ブランド、 tender 特色ある商品をグローバル市場へ展開するため、越境ビジネス、商品選定、デジタルマーケティング、 AIプラットフォームを融合させた事業を展開しています。</p>
-          <p>日本の供給事業者（サプライヤー）にとっては、世界市場への販売・発信・顧客接点づくりを支援するグローバルな窓口となり、世界中のお客様にとっては、信頼できる日本発の商品と情報に出會える最高の入口を目指します。</p>
+          <p>福瑞株式会社（フクズイカブシキガイシャ）は、福岡を拠点とする日本法人です。日本のメーカー、地域ブランド、特色ある商品をグローバル市場へ展開するため、越境ビジネス、商品選定、デジタルマーケティング、 AIプラットフォームを融合させた事業を展開しています。</p>
+          <p>日本の供給事業者（サプライヤー）にとっては、世界市場への販売・発信・顧客接点づくりを支援するグローバルな窓口となり、世界中のお客様にとっては、信頼できる日本発の商品と情報に出会える最高の入口を目指します。</p>
           <p class="zh">福瑞株式会社（フクズイカブシキガイシャ）是一家以福岡為據點的日本法人。為了將日本的製造商、地方品牌及特色商品推向全球市場，我們展開了結合跨境商務、商品選定、數位行銷與 AI 平台的融合事業。</p>
- <p class="zh">對於日本的供應商而言，福瑞是協助其向世界市場銷售、傳播並建立客戶鏈結的全球窗口。對於世界各地的客戶而言，我們致力於成為能與值得信賴的日本商品及資訊相遇的最佳入口。更希望為世界各地的企業與消費者，嚴選兼具卓越品質、深厚底緯與生活美學的日本好物。</p>
+ <p class="zh">對於日本的供應商而言，福瑞是協助其向世界市場銷售、傳播並建立客戶鏈結的全球窗口。對於世界各地的客戶而言，我們致力於成為能與值得信賴的日本商品及資訊相遇的最佳入口。更希望為世界各地的企業與消費者，嚴選兼具卓越品質、深厚底蘊與生活美學的日本好物。</p>
         </div>
       </div>
      </section>
@@ -359,7 +388,7 @@
          <div>
   <dt>所在地</dt>
   <dd style="line-height: 1.6;">
-    <span id="company-address">〒810-0001 福岡県福岡市中央区天神2丁目3-10<br>天神パインクレスト1114号室</span>
+    <span id="company-address">〒810-0001 福岡市中央区天神二丁目3番10-1114号 天神パインクレスト</span>
     <button type="button" onclick="copyAddress()" style="border: none; background: transparent; cursor: pointer; color: var(--gold); margin-left: 6px; font-size: 13px; vertical-align: middle; padding: 2px 4px;" title="Copy Address">
       📋 <span id="copy-text" style="font-size: 12px; font-weight: 500;">Copy</span>
     </button>
@@ -382,16 +411,18 @@
           <p class="zh">歡迎日本供應商、全球企業與跨國合作夥伴前來洽詢商品引進、品牌合作與跨境銷售機會。</p>
  <p>We welcome Japanese suppliers, global enterprises, and international partners to explore opportunities in product sourcing, brand collaboration, and cross-border sales.</p>
         </div>
-        <form id="contact-form" action="https://formspree.io/f/meebpjlv" method="POST">
-          <label>Name<input type="text" name="name" required></label>
-          <label>Company<input type="text" name="company"></label>
-          <label>Email<input type="email" name="email" required></label>
-          <label>Message<textarea name="message" rows="5" required></textarea></label>
-          <button type="submit" id="submit-button">Send Message</button>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/meebpjlv" method="POST">
+          <p class="form-note">「必須」の項目をご入力ください。</p>
+          <label>お名前 / 姓名（必須）<input type="text" name="name" required></label>
+          <label>会社名 / 公司名稱<input type="text" name="company"></label>
+          <label>メールアドレス / 電子郵件（必須）<input type="email" name="email" required></label>
+          <label>お問い合わせ内容 / 詢問內容（必須）<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" id="submit-button">送信する / 送出訊息</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
         <div id="thank-you-message" style="display:none;">
-          <h3>感謝您的聯絡！</h3>
-          <p>我們已經收到您的訊息，會盡快與您聯繫。</p>
+          <h3>お問い合わせありがとうございます。</h3>
+          <p>お問い合わせを受け付けました。確認後、ご連絡いたします。</p><p>我們已收到您的訊息，確認後將與您聯繫。</p>
         </div>
       </div>
     </section>
@@ -408,23 +439,46 @@
     const form = document.getElementById("contact-form");
     const thankYou = document.getElementById("thank-you-message");
 
+    const submitButton = document.getElementById("submit-button");
+    const formStatus = document.getElementById("form-status");
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const formData = new FormData(form);
-      
-      const response = await fetch(form.action, {
-        method: "POST",
-        body: formData,
-        headers: { 'Accept': 'application/json' }
-      });
-
-      if (response.ok) {
-        form.style.display = "none";
+      if (submitButton.disabled) return;
+      submitButton.disabled = true;
+      submitButton.textContent = "送信中… / 傳送中…";
+      formStatus.dataset.state = "";
+      formStatus.textContent = "送信しています。しばらくお待ちください。 / 正在傳送，請稍候。";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST", body: new FormData(form), headers: { "Accept": "application/json" }
+        });
+        if (!response.ok) throw new Error("Submission failed");
+        formStatus.dataset.state = "success";
+        formStatus.textContent = "送信が完了しました。 / 訊息已成功送出。";
         thankYou.style.display = "block";
-      } else {
-        alert("送出失敗，請再試一次。");
+        form.reset();
+        submitButton.textContent = "送信済み / 已送出";
+      } catch (error) {
+        formStatus.dataset.state = "error";
+        formStatus.textContent = "送信を確認できませんでした。通信環境をご確認のうえ、再度お試しください。 / 無法確認傳送結果，請檢查網路後重試。";
+        submitButton.disabled = false;
+        submitButton.textContent = "再送信 / 重新送出";
       }
     });
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mainNavigation = document.getElementById("main-navigation");
+    const closeMenu = () => {
+      mainNavigation.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    };
+    menuToggle.addEventListener("click", () => {
+      const open = menuToggle.getAttribute("aria-expanded") !== "true";
+      menuToggle.setAttribute("aria-expanded", String(open));
+      mainNavigation.classList.toggle("is-open", open);
+    });
+    mainNavigation.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+    window.addEventListener("resize", () => { if (window.innerWidth > 900) closeMenu(); });
 
     // 1. 禁用滑鼠右鍵
   document.addEventListener('contextmenu', function(e) {
