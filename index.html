@@ -145,6 +145,15 @@
       .service-card-heading { gap: 12px; }
       .service-card-heading h3 { font-size: 18px; }
     }
+    .brand-heading-row { display: flex; align-items: center; gap: 20px; margin-bottom: 24px; }
+    .brand-heading-row .brand-name { flex-shrink: 0; margin: 0; }
+    .brand-heading-row .brand-tagline { min-width: 0; margin: 0; font-size: 19px; }
+    @media (max-width: 600px) {
+      .brand-heading-row { gap: 14px; }
+      .brand-heading-row .brand-name { font-size: 44px; }
+      .brand-heading-row .brand-tagline { font-size: 17px; }
+      .brand-heading-row .heading-zh { font-size: 14px; }
+    }
     /* Japanese-led bilingual hierarchy */
     h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: 0; }
     h3 { line-height: 1.5; }
@@ -332,8 +341,8 @@
         <img class="brand-photo" src="https://www.thefrea.com/assets/tea-restored-20260921.webp" width="1672" height="941" loading="lazy" alt="日差しの中でお茶を楽しむひとときと fréa の暮らしの道具">
         <div class="brand-copy">
           <p class="section-kicker">Our Brand</p>
-          <p class="brand-section-label">運営ブランド <span lang="zh-Hant">／營運品牌</span></p><h2 id="brand-title" class="brand-name">fréa</h2>
-          <h3 class="brand-tagline">日本の暮らしから、日々の選りすぐりを。<span class="heading-zh" lang="zh-Hant">從日本日常，挑選生活好物。</span></h3>
+          <p class="brand-section-label">運営ブランド <span lang="zh-Hant">／營運品牌</span></p><div class="brand-heading-row"><h2 id="brand-title" class="brand-name">fréa</h2>
+          <h3 class="brand-tagline">日本の暮らしから、日々の選りすぐりを。<span class="heading-zh" lang="zh-Hant">從日本日常，挑選生活好物。</span></h3></div>
           <p>福瑞株式会社が運営するセレクトショップ。日本の食卓、キッチン、日常の暮らしに寄り添う商品を厳選し、お届けします。</p>
           <p>自社開発のAI越境ECプラットフォームを活用し、商品情報の翻訳・整理やコンテンツ制作を支援。fréa の運営を通じて、日本の商品を海外のお客様へ届ける仕組みを育てています。</p>
           <p class="zh" lang="zh-Hant">fréa 是福瑞株式會社經營的選品品牌，從日本的餐桌、廚房與日常生活中，挑選實用且富有質感的商品，為生活帶來值得珍惜的小細節。</p>
