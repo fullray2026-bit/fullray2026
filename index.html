@@ -136,6 +136,14 @@
     }
 
 
+    .service-card-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    .service-card-heading .icon { flex: 0 0 54px; margin-bottom: 0; }
+    .service-card-heading h3 { margin: 0; min-width: 0; font-size: 20px; overflow-wrap: anywhere; }
+    .service-card-heading .heading-zh { margin-top: 6px; font-size: 15px; }
+    @media (max-width: 600px) {
+      .service-card-heading { gap: 12px; }
+      .service-card-heading h3 { font-size: 18px; }
+    }
     /* Japanese-led bilingual hierarchy */
     h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: 0; }
     h3 { line-height: 1.5; }
@@ -267,22 +275,19 @@
         <h2>事業内容<span class="heading-zh" lang="zh-Hant">服務內容</span></h2>
         <div class="cards three">
           <article class="card">
-            <div class="icon">JP</div>
-            <h3>日本商品の選定<span class="heading-zh" lang="zh-Hant">日本選品</span></h3>
+            <div class="service-card-heading"><div class="icon">JP</div><h3>日本商品の選定<span class="heading-zh" lang="zh-Hant">日本選品</span></h3></div>
             <p>日本のメーカー、地域ブランド、工房、特色ある商品の発掘・選定。</p>
             <p class="zh" lang="zh-Hant">日本選品：發掘日本在地品牌、特色工房與具有長期信任度的生活商品。</p>
             
           </article>
           <article class="card">
-            <div class="icon">GM</div>
-            <h3>海外市場への展開支援<span class="heading-zh" lang="zh-Hant">海外市場拓展</span></h3>
+            <div class="service-card-heading"><div class="icon">GM</div><h3>海外市場への展開支援<span class="heading-zh" lang="zh-Hant">海外市場拓展</span></h3></div>
             <p>グローバル市場向けの販売チャネル構築、ブランド認知拡大、越境流通、そして顧客接点づくりを包括的に支援。</p>
             <p class="zh" lang="zh-Hant">全球市場窗口：協助日本供應商以更適合消費者的方式進入市場。</p>
             
           </article>
           <article class="card">
-            <div class="icon">AI</div>
-            <h3>AI越境ECプラットフォーム<span class="heading-zh" lang="zh-Hant">AI 跨境電商平台</span></h3>
+            <div class="service-card-heading"><div class="icon">AI</div><h3>AI越境ECプラットフォーム<span class="heading-zh" lang="zh-Hant">AI 跨境電商平台</span></h3></div>
             <p>商品情報、多言語コンテンツ、販売データ、顧客対応をAIとデジタル技術で効率化。</p>
             <p class="zh" lang="zh-Hant">AI 跨境平台：透過 AI 整理商品資訊、多語內容、銷售資料與顧客服務流程。</p>
             
