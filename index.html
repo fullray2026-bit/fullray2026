@@ -121,7 +121,21 @@
     @media (max-width: 768px) { .vision-title { white-space: normal; } }
     .vision-cards .mini-card { background-color: rgba(247, 244, 238, 0.95) !important; font-weight: 500 !important; }
     .vision-cards .mini-card span { color: #1A2F2F !important; }
-      /* Responsive navigation and contact form */
+  
+    .brand-section { background: var(--cream); }
+    .brand-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .brand-photo { display: block; width: 100%; height: auto; border-radius: 24px; }
+    .brand-name { font-family: Georgia, serif; font-size: 64px; font-weight: 400; letter-spacing: .03em; margin-bottom: 16px; }
+    .brand-tagline { font-size: 22px; line-height: 1.6; }
+    .brand-copy p { color: var(--muted); }
+    .brand-footer a { text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 900px) {
+      .brand-grid { grid-template-columns: 1fr; gap: 28px; }
+      .brand-name { font-size: 52px; }
+      .brand-tagline { font-size: 20px; }
+    }
+
+    /* Responsive navigation and contact form */
     .menu-toggle { display: none; }
     .hero-grid > *, .split > *, .contact-box > * { min-width: 0; }
     h1 { width: auto !important; overflow-wrap: anywhere; }
@@ -274,6 +288,21 @@
     </section>
 
   
+
+    <section id="brand" class="section brand-section" aria-labelledby="brand-title">
+      <div class="container brand-grid">
+        <img class="brand-photo" src="https://www.thefrea.com/assets/tea-restored-20260921.webp" width="1672" height="941" loading="lazy" alt="日差しの中でお茶を楽しむひとときと fréa の暮らしの道具">
+        <div class="brand-copy">
+          <p class="section-kicker">Our Brand｜運営ブランド</p>
+          <h2 id="brand-title" class="brand-name">fréa</h2>
+          <h3 class="brand-tagline">日本の暮らしから、日々の選りすぐりを。</h3>
+          <p>福瑞株式会社が運営するセレクトショップ。日本の食卓、キッチン、日常の暮らしに寄り添う商品を厳選し、お届けします。</p>
+          <p class="zh">fréa 是福瑞株式會社經營的選品品牌，從日本的餐桌、廚房與日常生活中，挑選實用且富有質感的商品，為生活帶來值得珍惜的小細節。</p>
+          <a class="btn primary" href="https://www.thefrea.com/" target="_blank" rel="noopener noreferrer">fréa オンラインストアへ ↗</a>
+        </div>
+      </div>
+    </section>
+
 <section class="section why-section">
       <div class="container">
         <p class="section-kicker">Why Full Ray</p>
@@ -431,6 +460,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <p>© 2026 福瑞株式会社 / Full Ray Co., Ltd.</p>
+      <p class="brand-footer">運営ブランド：<a href="https://www.thefrea.com/" target="_blank" rel="noopener noreferrer">fréa ↗</a></p>
       <p>AI Platform × Japan Selection × Global Markets</p>
     </div>
   </footer>
