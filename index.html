@@ -135,6 +135,22 @@
       .brand-tagline { font-size: 20px; }
     }
 
+
+    /* Japanese-led bilingual hierarchy */
+    h2 { font-size: clamp(28px, 3vw, 40px); line-height: 1.45; letter-spacing: 0; }
+    h3 { line-height: 1.5; }
+    .heading-zh { display: block; margin-top: 10px; font-size: 17px; line-height: 1.6; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+    .vision-section .heading-zh { color: rgba(255,255,255,.85); }
+    .main-nav { gap: 20px; letter-spacing: 0; }
+    .main-nav a span, .label-zh { display: block; font-size: 11px; font-weight: 400; color: var(--muted); }
+    .brand-section-label { color: var(--green) !important; font-weight: 700; margin-bottom: 8px; }
+    .vision-title { white-space: normal !important; }
+    .vision-cards hr:first-child { display: none; }
+    @media (max-width: 900px) {
+      .main-nav a span { font-size: 12px; }
+      .heading-zh { font-size: 16px; }
+    }
+
     /* Responsive navigation and contact form */
     .menu-toggle { display: none; }
     .hero-grid > *, .split > *, .contact-box > * { min-width: 0; }
@@ -175,11 +191,11 @@
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="メニューを開閉">メニュー ☰</button>
       <nav id="main-navigation" class="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#vision">Vision</a>
-        <a href="#company">Company</a>
-        <a href="#contact">Contact</a>
+        <a href="#about">私たちについて<span lang="zh-Hant">關於我們</span></a>
+        <a href="#services">事業内容<span lang="zh-Hant">服務內容</span></a>
+        <a href="#vision">ビジョン<span lang="zh-Hant">企業願景</span></a>
+        <a href="#company">会社概要<span lang="zh-Hant">公司資訊</span></a>
+        <a href="#contact">お問い合わせ<span lang="zh-Hant">聯絡我們</span></a>
       </nav>
     </div>
   </header>
@@ -189,12 +205,12 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">Japan Selection × Global Markets × AI Platform</p>
-          <h1> AI跨境平台 × 全球市場 × 日本選品 </h1>
+          <h1>日本の選りすぐりを、<br>AIとともに世界へ。<span class="heading-zh" lang="zh-Hant">結合 AI，讓日本好物走向世界。</span></h1>
           <p class="hero-lead">福岡を拠点とする日本法人として、日本の優れた商品をグローバル市場へと繋ぐ越境ビジネスと、それを支えるAIプラットフォームを展開しています。</p>
-          <p class="hero-sub">以日本選品、全球市場洞察與 AI 跨境平台為核心，協助日本供應商佈局全球，也為世界各地的客戶帶來真正融入日本生活的優質商品。</p>
+          <p class="hero-sub" lang="zh-Hant">以日本選品、全球市場洞察與 AI 跨境平台為核心，協助日本供應商佈局全球，也為世界各地的客戶帶來真正融入日本生活的優質商品。</p>
           <div class="button-row">
-            <a class="btn primary" href="#services">Our Services</a>
-            <a class="btn secondary" href="#contact">Contact Us</a>
+            <a class="btn primary" href="#services">事業内容を見る / 查看服務</a>
+            <a class="btn secondary" href="#contact">お問い合わせ / 聯絡我們</a>
           </div>
         </div>
         <div class="hero-visual" role="img" aria-label="Minimal abstract business visual">
@@ -234,13 +250,13 @@
       <div class="container split" style="position: relative; z-index: 1;">
         <div>
           <p class="section-kicker">About Us</p>
-          <h2>A Fukuoka-based gateway connecting Japanese suppliers with Global Markets.</h2>
+          <h2>福岡から、日本と世界をつなぐ。<span class="heading-zh" lang="zh-Hant">立足福岡，連結日本與世界。</span></h2>
         </div>
         <div class="body-copy">
           <p>福瑞株式会社（フクズイカブシキガイシャ）は、福岡を拠点とする日本法人です。日本のメーカー、地域ブランド、特色ある商品をグローバル市場へ展開するため、越境ビジネス、商品選定、デジタルマーケティング、 AIプラットフォームを融合させた事業を展開しています。</p>
           <p>日本の供給事業者（サプライヤー）にとっては、世界市場への販売・発信・顧客接点づくりを支援するグローバルな窓口となり、世界中のお客様にとっては、信頼できる日本発の商品と情報に出会える最高の入口を目指します。</p>
-          <p class="zh">福瑞株式会社（フクズイカブシキガイシャ）是一家以福岡為據點的日本法人。為了將日本的製造商、地方品牌及特色商品推向全球市場，我們展開了結合跨境商務、商品選定、數位行銷與 AI 平台的融合事業。</p>
- <p class="zh">對於日本的供應商而言，福瑞是協助其向世界市場銷售、傳播並建立客戶鏈結的全球窗口。對於世界各地的客戶而言，我們致力於成為能與值得信賴的日本商品及資訊相遇的最佳入口。更希望為世界各地的企業與消費者，嚴選兼具卓越品質、深厚底蘊與生活美學的日本好物。</p>
+          <p class="zh" lang="zh-Hant">福瑞株式会社（フクズイカブシキガイシャ）是一家以福岡為據點的日本法人。為了將日本的製造商、地方品牌及特色商品推向全球市場，我們展開了結合跨境商務、商品選定、數位行銷與 AI 平台的融合事業。</p>
+ <p class="zh" lang="zh-Hant">對於日本的供應商而言，福瑞是協助其向世界市場銷售、傳播並建立客戶鏈結的全球窗口。對於世界各地的客戶而言，我們致力於成為能與值得信賴的日本商品及資訊相遇的最佳入口。更希望為世界各地的企業與消費者，嚴選兼具卓越品質、深厚底蘊與生活美學的日本好物。</p>
         </div>
       </div>
      </section>
@@ -248,40 +264,28 @@
     <section id="services" class="section services-section">
       <div class="container">
         <p class="section-kicker">What We Do</p>
-        <h2>Our Services</h2>
+        <h2>事業内容<span class="heading-zh" lang="zh-Hant">服務內容</span></h2>
         <div class="cards three">
           <article class="card">
             <div class="icon">JP</div>
-            <h3>Japan Product Selection</h3>
+            <h3>日本商品の選定<span class="heading-zh" lang="zh-Hant">日本選品</span></h3>
             <p>日本のメーカー、地域ブランド、工房、特色ある商品の発掘・選定。</p>
-            <p class="zh">日本選品：發掘日本在地品牌、特色工房與具有長期信任度的生活商品。</p>
-            <ul>
-              <li>Local brand sourcing</li>
-              <li>Product curation</li>
-              <li>Supplier communication</li>
-            </ul>
+            <p class="zh" lang="zh-Hant">日本選品：發掘日本在地品牌、特色工房與具有長期信任度的生活商品。</p>
+            
           </article>
           <article class="card">
             <div class="icon">GM</div>
-            <h3>Global Markets Gateway</h3>
+            <h3>海外市場への展開支援<span class="heading-zh" lang="zh-Hant">海外市場拓展</span></h3>
             <p>グローバル市場向けの販売チャネル構築、ブランド認知拡大、越境流通、そして顧客接点づくりを包括的に支援。</p>
-            <p class="zh">全球市場窗口：協助日本供應商以更適合消費者的方式進入市場。</p>
-            <ul>
-              <li>Global Markets entry</li>
-              <li>Cross-border sales</li>
-              <li>Brand localization</li>
-            </ul>
+            <p class="zh" lang="zh-Hant">全球市場窗口：協助日本供應商以更適合消費者的方式進入市場。</p>
+            
           </article>
           <article class="card">
             <div class="icon">AI</div>
-            <h3>AI Cross-Border Platform</h3>
+            <h3>AI越境ECプラットフォーム<span class="heading-zh" lang="zh-Hant">AI 跨境電商平台</span></h3>
             <p>商品情報、多言語コンテンツ、販売データ、顧客対応をAIとデジタル技術で効率化。</p>
-            <p class="zh">AI 跨境平台：透過 AI 整理商品資訊、多語內容、銷售資料與顧客服務流程。</p>
-            <ul>
-              <li>Multilingual content</li>
-              <li>Data-driven operation</li>
-              <li>Digital workflow</li>
-            </ul>
+            <p class="zh" lang="zh-Hant">AI 跨境平台：透過 AI 整理商品資訊、多語內容、銷售資料與顧客服務流程。</p>
+            
           </article>
         </div>
       </div>
@@ -293,14 +297,14 @@
       <div class="container brand-grid">
         <img class="brand-photo" src="https://www.thefrea.com/assets/tea-restored-20260921.webp" width="1672" height="941" loading="lazy" alt="日差しの中でお茶を楽しむひとときと fréa の暮らしの道具">
         <div class="brand-copy">
-          <p class="section-kicker">Our Brand｜運営ブランド</p>
-          <h2 id="brand-title" class="brand-name">fréa</h2>
-          <h3 class="brand-tagline">日本の暮らしから、日々の選りすぐりを。</h3>
+          <p class="section-kicker">Our Brand</p>
+          <p class="brand-section-label">運営ブランド <span lang="zh-Hant">／營運品牌</span></p><h2 id="brand-title" class="brand-name">fréa</h2>
+          <h3 class="brand-tagline">日本の暮らしから、日々の選りすぐりを。<span class="heading-zh" lang="zh-Hant">從日本日常，挑選生活好物。</span></h3>
           <p>福瑞株式会社が運営するセレクトショップ。日本の食卓、キッチン、日常の暮らしに寄り添う商品を厳選し、お届けします。</p>
-          <p class="zh">fréa 是福瑞株式會社經營的選品品牌，從日本的餐桌、廚房與日常生活中，挑選實用且富有質感的商品，為生活帶來值得珍惜的小細節。</p>
+          <p class="zh" lang="zh-Hant">fréa 是福瑞株式會社經營的選品品牌，從日本的餐桌、廚房與日常生活中，挑選實用且富有質感的商品，為生活帶來值得珍惜的小細節。</p>
           <p>自社開発のAI越境ECプラットフォームを活用し、商品情報の翻訳・整理やコンテンツ制作を支援。fréa の運営を通じて、日本の商品を海外のお客様へ届ける仕組みを育てています。</p>
-          <p class="zh">結合自社開發的 AI 跨境電商平台，輔助商品資料翻譯、整理與內容製作，並透過 fréa 的實際營運，持續完善日本商品走向海外市場的流程。</p>
-          <a class="btn primary" href="https://www.thefrea.com/" target="_blank" rel="noopener noreferrer">fréa オンラインストアへ ↗</a>
+          <p class="zh" lang="zh-Hant">結合自社開發的 AI 跨境電商平台，輔助商品資料翻譯、整理與內容製作，並透過 fréa 的實際營運，持續完善日本商品走向海外市場的流程。</p>
+          <a class="btn primary" href="https://www.thefrea.com/" target="_blank" rel="noopener noreferrer">fréa ストアへ / 前往商店 ↗</a>
         </div>
       </div>
     </section>
@@ -308,30 +312,30 @@
 <section class="section why-section">
       <div class="container">
         <p class="section-kicker">Why Full Ray</p>
-        <h2>From Fukuoka to Global Markets, practical support for cross-border growth.</h2>
+        <h2>福瑞が大切にすること<span class="heading-zh" lang="zh-Hant">我們重視的價值</span></h2>
         <div class="cards four">
           
           <div class="mini-card">
             <strong>日本・グローバル市場への理解</strong>
-            <span style="display: block; font-size: 14px; color: var(--muted); line-height: 1.5;">Japan-Global Networks</span>
+            
             <span style="display: block; font-size: 14px; color: var(--muted); font-weight: 700; margin-top: 4px; line-height: 1.5;">整合日本頂級產業資源，驅動無國界市場的高效媒合</span>
           </div>
 
           <div class="mini-card">
             <strong>日本法人としての信頼性</strong>
-            <span style="display: block; font-size: 14px; color: var(--muted); line-height: 1.5;">Fukuoka-based Company</span>
+            
             <span style="display: block; font-size: 14px; color: var(--muted); font-weight: 700; margin-top: 4px; line-height: 1.5;">以福岡日本法人作為全球合作窗口</span>
           </div>
 
           <div class="mini-card">
             <strong>越境取引・運営知識</strong>
-            <span style="display: block; font-size: 14px; color: var(--muted); line-height: 1.5;">Cross-Border Expertise</span>
+            
             <span style="display: block; font-size: 14px; color: var(--muted); font-weight: 700; margin-top: 4px; line-height: 1.5;">具備跨境銷售與市場導入能力</span>
           </div>
 
           <div class="mini-card">
             <strong>AI活用による効率化</strong>
-            <span style="display: block; font-size: 14px; color: var(--muted); line-height: 1.5;">AI-Driven Operations</span>
+            
             <span style="display: block; font-size: 14px; color: var(--muted); font-weight: 700; margin-top: 4px; line-height: 1.5;">以 AI 核心技術大幅提升營運效率</span>
           </div>
 
@@ -358,7 +362,7 @@
   <p class="section-kicker" style="color: var(--gold); text-align: center; margin: 0 auto 16px;">Our Vision</p>
   
   <h2 class="vision-title" style="text-align: center; margin: 0 auto 36px; white-space: nowrap;">
-    To build a sustainable gateway<br>between Japan and Global Markets.
+    日本と世界をつなぐ、<br>持続可能な架け橋へ。<span class="heading-zh" lang="zh-Hant">成為連結日本與世界的長久橋梁。</span>
   </h2>
 
   <style>
@@ -379,9 +383,7 @@
   <div class="mini-card" style="padding: 48px; text-align: left; display: flex; flex-direction: column; gap: 28px; min-height: auto;">
     
     <!-- 1. 英文部分：已改為靠左對齊 -->
-    <p style="font-size: 16px; color: #1A2F2F; font-weight: 500; margin: 0; line-height: 1.6; letter-spacing: 0.02em; text-align: left; max-width: 800px;">
-      Connecting Japanese excellence with customers worldwide through curated selections, localized insights, and AI-driven cross-border operations.
-    </p>
+    
     
     <!-- 分隔線：靠左對齊 -->
     <hr style="border: none; border-top: 1px solid rgba(47, 79, 79, 0.1); width: 60px; margin: 0 0;">
@@ -409,15 +411,15 @@
       <div class="container split">
         <div>
           <p class="section-kicker">Company</p>
-          <h2>Company Information</h2>
+          <h2>会社概要<span class="heading-zh" lang="zh-Hant">公司資訊</span></h2>
         </div>
         <dl class="company-list">
-          <div><dt>会社名</dt><dd>福瑞株式会社（フクズイカブシキガイシャ）<br>Full Ray Co., Ltd.</dd></div>
-          <div><dt>法人番号</dt><dd>7290001114326</dd></div>
-          <div><dt>設立</dt><dd>2026年5月</dd></div>
-          <div><dt>資本金</dt><dd>1,700万円</dd></div>
+          <div><dt>会社名<span class="label-zh" lang="zh-Hant">公司名稱</span></dt><dd>福瑞株式会社（フクズイカブシキガイシャ）<br>Full Ray Co., Ltd.</dd></div>
+          <div><dt>法人番号<span class="label-zh" lang="zh-Hant">法人編號</span></dt><dd>7290001114326</dd></div>
+          <div><dt>設立<span class="label-zh" lang="zh-Hant">成立時間</span></dt><dd>2026年5月</dd></div>
+          <div><dt>資本金<span class="label-zh" lang="zh-Hant">資本額</span></dt><dd>1,700万円</dd></div>
          <div>
-  <dt>所在地</dt>
+  <dt>所在地<span class="label-zh" lang="zh-Hant">公司地址</span></dt>
   <dd style="line-height: 1.6;">
     <span id="company-address">〒810-0001 福岡市中央区天神二丁目3番10-1114号<br><span style="white-space: nowrap;">天神パインクレスト</span></span>
     <button type="button" onclick="copyAddress()" style="border: none; background: transparent; cursor: pointer; color: var(--gold); margin-left: 6px; font-size: 13px; vertical-align: middle; padding: 2px 4px;" title="Copy Address">
@@ -425,9 +427,9 @@
     </button>
   </dd>
 </div>
-          <div><dt>主要取引銀行</dt><dd>福岡銀行</dd></div>
-          <div><dt>事業内容</dt><dd>AI越境プラットフォーム / デジタルマーケティング<br>日本選品 / グローバル市場展開</dd></div>
-          <div><dt>代表者</dt><dd>代表取締役 チェン ホーパン CHEN HO PANG</dd></div>
+          <div><dt>主要取引銀行<span class="label-zh" lang="zh-Hant">主要往來銀行</span></dt><dd>福岡銀行</dd></div>
+          <div><dt>事業内容<span class="label-zh" lang="zh-Hant">業務內容</span></dt><dd>AI越境プラットフォーム / デジタルマーケティング<br>日本選品 / グローバル市場展開</dd></div>
+          <div><dt>代表者<span class="label-zh" lang="zh-Hant">代表人</span></dt><dd>代表取締役 チェン ホーパン CHEN HO PANG</dd></div>
         </dl>
       </div>
     </section>
@@ -437,13 +439,12 @@
       <div class="container contact-box">
         <div>
           <p class="section-kicker">Contact</p>
-          <h2>Connecting Japanese Excellence with Global Markets.</h2>
+          <h2>お問い合わせ<span class="heading-zh" lang="zh-Hant">聯絡我們</span></h2>
           <p>日本商品のグローバル展開、商品仕入れ、ブランド連携、越境販売に関するご相談は、下記フォームよりお問い合わせください。</p>
-          <p class="zh">歡迎日本供應商、全球企業與跨國合作夥伴前來洽詢商品引進、品牌合作與跨境銷售機會。</p>
- <p>We welcome Japanese suppliers, global enterprises, and international partners to explore opportunities in product sourcing, brand collaboration, and cross-border sales.</p>
+          <p class="zh" lang="zh-Hant">歡迎日本供應商、全球企業與跨國合作夥伴前來洽詢商品引進、品牌合作與跨境銷售機會。</p>
         </div>
         <form class="contact-form" id="contact-form" action="https://formspree.io/f/meebpjlv" method="POST">
-          <p class="form-note">「必須」の項目をご入力ください。</p>
+          <p class="form-note">「必須」の項目をご入力ください。 / 請填寫必填欄位。</p>
           <label>お名前 / 姓名（必須）<input type="text" name="name" required></label>
           <label>会社名 / 公司名稱<input type="text" name="company"></label>
           <label>メールアドレス / 電子郵件（必須）<input type="email" name="email" required></label>
