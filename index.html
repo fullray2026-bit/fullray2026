@@ -193,6 +193,18 @@
       .contact-box { padding: 24px; gap: 28px; }
       .contact-form button { width: 100%; }
     }
+
+    .privacy-link { border: 0; padding: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .privacy-dialog { width: min(760px, calc(100% - 32px)); max-height: 85vh; max-height: 85dvh; padding: 0; border: 1px solid var(--line); border-radius: 20px; background: var(--cream); color: var(--text); }
+    .privacy-dialog::backdrop { background: rgba(20,35,35,.55); }
+    .privacy-header { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 24px; background: var(--cream); border-bottom: 1px solid var(--line); z-index: 1; }
+    .privacy-header h2 { font-size: 20px; margin: 0; }
+    .privacy-close { flex-shrink: 0; min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 50%; background: var(--white); color: var(--green); font-size: 24px; cursor: pointer; }
+    .privacy-content { padding: 24px; font-size: 14px; line-height: 1.8; }
+    .privacy-content h3 { font-size: 18px; margin: 24px 0 10px; }
+    .privacy-content a { text-decoration: underline; overflow-wrap: anywhere; }
+    .privacy-content hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+    .privacy-link:focus-visible, .privacy-close:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
   </style>
 </head>
 <body>
@@ -459,6 +471,7 @@
           <label>会社名 / 公司名稱<input type="text" name="company"></label>
           <label>メールアドレス / 電子郵件（必須）<input type="email" name="email" required></label>
           <label>お問い合わせ内容 / 詢問內容（必須）<textarea name="message" rows="5" required></textarea></label>
+          <p class="form-note">入力情報はお問い合わせへの対応に利用します。 / 填寫資料將用於回覆您的詢問。<button type="button" class="privacy-link" data-open-privacy>プライバシーポリシー / 隱私權政策</button></p>
           <button type="submit" id="submit-button">送信する / 送出訊息</button>
           <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -475,10 +488,79 @@
       <p>© 2026 福瑞株式会社 / Full Ray Co., Ltd.</p>
       
       <p>AI Platform × Japan Selection × Global Markets</p>
+      <button type="button" class="privacy-link" data-open-privacy>プライバシーポリシー / 隱私權政策</button>
     </div>
   </footer>
 
+
+  <dialog id="privacy-dialog" class="privacy-dialog" aria-labelledby="privacy-title">
+    <div class="privacy-header"><h2 id="privacy-title">プライバシーポリシー<br><small lang="zh-Hant">隱私權政策</small></h2><button type="button" class="privacy-close" aria-label="閉じる / 關閉" autofocus>×</button></div>
+    <div class="privacy-content">
+      <p>最終更新日：2026年12月4日</p>
+      <section lang="ja" aria-label="日本語">
+        <p>福瑞株式会社（以下「当社」）は、本ウェブサイトのお問い合わせ等を通じて取得する個人情報を、以下の方針に基づき取り扱います。</p>
+        <h3>1. 事業者・お問い合わせ窓口</h3>
+        <p>福瑞株式会社 / Full Ray Co., Ltd.<br>代表者：CHEN HO PANG<br>〒810-0001 福岡市中央区天神二丁目3番10-1114号<br>天神パインクレスト<br>個人情報に関するご相談は、本サイトのお問い合わせフォームまたは上記住所への郵送でお寄せください。</p>
+        <h3>2. 取得する情報と利用目的</h3>
+        <p>フォームに入力された氏名、会社名、メールアドレス、お問い合わせ内容を、お問い合わせへの回答、必要な連絡およびご相談への対応に利用します。不要な機微情報やクレジットカード情報等は入力しないでください。</p>
+        <h3>3. 外部サービス・国外での取扱い</h3>
+        <p>フォームの送信・受付にはFormspreeを使用し、入力情報は同サービスに送信されます。Formspreeの方針によれば、米国および同社が事業を行うその他の国で情報が処理される場合があります。詳細は<a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspreeのプライバシーポリシー（英語・別ウィンドウ）</a>をご確認ください。</p>
+        <p>本サイトはGitHub Pagesによる配信とGoogle Fontsによるフォント表示を利用しています。アクセス時にIPアドレスやブラウザー等の通信情報が各サービスに送信される場合があります。各社の取扱いは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a>および<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>の方針をご参照ください。</p>
+        <h3>4. 第三者への提供</h3>
+        <p>業務に必要な委託や法令で認められる場合を除き、ご本人の同意なく個人情報を第三者に提供しません。国外への提供等については、適用法令に従って取り扱います。</p>
+        <h3>5. 保存・安全管理</h3>
+        <p>個人情報は利用目的の達成および法令上必要な範囲で保存し、不要となった情報は適切に削除する方針です。不正アクセス、漏えい等の防止に必要な安全管理措置を講じます。安全管理措置に関するご質問は上記窓口へお問い合わせください。</p>
+        <h3>6. 開示・訂正・利用停止等</h3>
+        <p>ご本人の情報について、開示、訂正、削除、利用停止等を希望される場合は、上記窓口へご連絡ください。本人確認のうえ、適用法令に従って対応します。</p>
+        <h3>7. 適用範囲・変更</h3>
+        <p>本方針は本企業サイトに適用されます。リンク先のfréaストア等は、各サイトの方針をご確認ください。本方針を変更した場合は、本サイトに更新内容を掲載します。</p>
+      </section>
+      <hr>
+      <section lang="zh-Hant" aria-label="繁體中文">
+        <p>最後更新：2026年12月4日</p>
+        <p>福瑞株式会社（以下稱「本公司」）依下列方針處理透過本網站聯絡詢問等方式取得的個人資料。</p>
+        <h3>1. 公司與聯絡窗口</h3>
+        <p>福瑞株式会社 / Full Ray Co., Ltd.<br>代表人：CHEN HO PANG<br>〒810-0001 福岡市中央区天神二丁目3番10-1114号<br>天神パインクレスト<br>個人資料相關問題，可透過本網站聯絡表單，或郵寄至上述地址與我們聯繫。</p>
+        <h3>2. 收集項目與使用目的</h3>
+        <p>您填寫的姓名、公司名稱、電子郵件與詢問內容，將用於回覆詢問、必要聯繫及處理您的洽詢。請勿填入不必要的敏感資料或信用卡資訊。</p>
+        <h3>3. 外部服務與境外處理</h3>
+        <p>本網站使用Formspree傳送及接收表單，填寫資料會傳送至該服務。依Formspree政策，資料可能在美國及其營運的其他國家處理。詳情請參閱<a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree隱私權政策（英文，另開視窗）</a>。</p>
+        <p>本網站使用GitHub Pages提供網站服務，並使用Google Fonts顯示字型。瀏覽時，IP位址、瀏覽器等連線資訊可能傳送至相關服務。請參閱<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a>與<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>的隱私權政策。</p>
+        <h3>4. 第三方提供</h3>
+        <p>除業務所需委外處理或法令允許的情況外，不會在未經本人同意下將個人資料提供予第三方。涉及境外提供等事項，將依適用法令處理。</p>
+        <h3>5. 保存與安全管理</h3>
+        <p>資料以達成使用目的及法令要求所需範圍為保存原則；不再需要的資料將適當刪除。本公司將採取必要安全管理措施，防止未經授權的存取與資料外洩。相關措施的詢問可向上述窗口提出。</p>
+        <h3>6. 查詢、更正與停止使用</h3>
+        <p>如需查詢、更正、刪除或停止使用您的個人資料，請聯絡上述窗口。我們將確認本人身分後，依適用法令處理。</p>
+        <h3>7. 適用範圍與更新</h3>
+        <p>本政策適用於此公司網站；fréa商店等連結網站，請另參閱各網站政策。政策變更將於本網站公布。</p>
+      </section>
+    </div>
+  </dialog>
+
   <script>
+    const privacyDialog = document.getElementById('privacy-dialog');
+    let privacyOpener;
+    let previousOverflow;
+    document.querySelectorAll('[data-open-privacy]').forEach(button => {
+      button.addEventListener('click', () => {
+        privacyOpener = button;
+        previousOverflow = document.documentElement.style.overflow;
+        privacyDialog.showModal();
+        privacyDialog.scrollTop = 0;
+        document.documentElement.style.overflow = 'hidden';
+      });
+    });
+    privacyDialog.querySelector('.privacy-close').addEventListener('click', () => privacyDialog.close());
+    privacyDialog.addEventListener('click', event => {
+      const rect = privacyDialog.getBoundingClientRect();
+      if (event.target === privacyDialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) privacyDialog.close();
+    });
+    privacyDialog.addEventListener('close', () => {
+      document.documentElement.style.overflow = previousOverflow || '';
+      privacyOpener?.focus({preventScroll: true});
+    });
+
     const form = document.getElementById("contact-form");
     const thankYou = document.getElementById("thank-you-message");
 
