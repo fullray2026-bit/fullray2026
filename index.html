@@ -159,6 +159,13 @@
       .heading-zh { font-size: 16px; }
     }
 
+    /* Compact company information rows */
+    .company-list > div { padding: 12px 0; }
+    .company-list dt, .company-list dd { line-height: 1.45; }
+    .company-list .label-zh { line-height: 1.35; margin-top: 3px; }
+    @media (max-width: 900px) {
+      .company-list > div { padding: 10px 0; gap: 5px; }
+    }
     /* Responsive navigation and contact form */
     .menu-toggle { display: none; }
     .hero-grid > *, .split > *, .contact-box > * { min-width: 0; }
